@@ -1,0 +1,6 @@
+streamlit
+openai
+SpeechRecognition
+pydub
+piper-tts
+onnxruntime
